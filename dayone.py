@@ -10,9 +10,9 @@ print(type(10))
 print(type(9.8))
 print(type(3.14))
 print(type(["Asabeneh", "Python", "Finland"]))
-print(type("Ellen"))
+print(type("Ryu"))
 print(type(4 - 4j))
-print(type("HENG"))
+print(type("LASTNAME"))
 print(type("FRANCE"))
 
 
